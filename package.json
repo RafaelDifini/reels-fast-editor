@@ -1,0 +1,26 @@
+{
+  "name": "reel-fast-editor",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Pipeline para gerar reels com Whisper + Claude + Remotion",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/analysis"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@reel-fast-editor/web",
+    "dev:remotion": "npm run dev --workspace=@reel-fast-editor/remotion",
+    "build:remotion": "npm run build --workspace=@reel-fast-editor/remotion",
+    "render": "npm run render --workspace=@reel-fast-editor/remotion",
+    "transcribe": "python services/transcription/run.py",
+    "analyze": "npm run analyze --workspace=@reel-fast-editor/analysis",
+    "test:parity": "vitest run tests/parity"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.1"
+  }
+}
