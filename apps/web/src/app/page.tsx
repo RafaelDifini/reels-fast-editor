@@ -102,7 +102,7 @@ export default function Home() {
           </div>
 
           <h1 className={styles.title}>
-            Reel Fast Editor
+            Reel <span>Fast Editor</span>
           </h1>
 
           <p className={styles.description}>
